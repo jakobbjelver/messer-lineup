@@ -106,24 +106,24 @@ itself ran for ~11 minutes and its table should not be a second measurement). Th
 hand-written on purpose; the numbers inside it are a command's output.
 
 <!-- mine:begin -->
-_nortic, tickster · measured · 2026-12-01T03:10:03Z_
+_nortic, tickster · measured · 2026-12-02T03:10:04Z_
 
 | Town | Source | Candidates | Rows | Not music | Filtered | Failures | Seconds |
 |---|---|---:|---:|---:|---:|---:|---:|
-| copenhagen | tickster | 48 | 26 | 11 | 0 | 0 | 27 |
-| gothenburg | nortic | 2177 | 8 | 4 | 0 | 0 | 0 |
-| gothenburg | tickster | 664 | 246 | 245 | 0 | 0 | 384 |
-| malmo | nortic | 2177 | 64 | 6 | 0 | 0 | 0 |
-| malmo | tickster | 243 | 137 | 42 | 0 | 0 | 134 |
-| stockholm | nortic | 2177 | 219 | 1076 | 0 | 0 | 1103 |
-| stockholm | tickster | 867 | 290 | 360 | 0 | 0 | 500 |
-| **total** | | **8353** | **990** | **1744** | **0** | **0** | |
+| copenhagen | tickster | 49 | 27 | 11 | 0 | 0 | 35 |
+| gothenburg | nortic | 2191 | 8 | 4 | 0 | 0 | 0 |
+| gothenburg | tickster | 673 | 249 | 244 | 0 | 0 | 458 |
+| malmo | nortic | 2191 | 65 | 7 | 0 | 0 | 0 |
+| malmo | tickster | 245 | 140 | 42 | 0 | 0 | 166 |
+| stockholm | nortic | 2191 | 216 | 1083 | 0 | 0 | 1533 |
+| stockholm | tickster | 867 | 288 | 363 | 0 | 0 | 604 |
+| **total** | | **8407** | **993** | **1754** | **0** | **0** | |
 
-Music policy: **1744** rows dropped (category 1063, form:allsang 1, form:bingo 1, form:dating 1, form:dinner 3, form:forelasning 1, form:forestallning 1, form:frukost 1, form:humor 2, form:julbord 6, form:kidz 1, form:marknad 2, form:middag 13, form:musikal 2, form:provning 41, form:pyssel 1, form:quiz 3, form:stand-up 4, form:standup 2, form:tasting 8, form:vendors 1, form:wrestling 3, venue 583).
+Music policy: **1754** rows dropped (category 1070, form:allsang 1, form:bingo 1, form:dating 1, form:dinner 3, form:forelasning 1, form:forestallning 1, form:frukost 1, form:humor 2, form:julbord 6, form:kidz 1, form:marknad 2, form:middag 13, form:musikal 2, form:provning 41, form:pyssel 1, form:quiz 3, form:stand-up 4, form:standup 2, form:tasting 8, form:vendors 1, form:wrestling 3, venue 586).
 25 rows at 19 unclassified room(s): Brygghuset, Odenplan, Thoravej 29 - Scenen, A house Ark, Calma Nightclub, Draken, EXCET, Ekonomiska museet - Stockholm, FRYSHUSET and 11 more. Published, and the next pass in `sources/venues` classifies them.
 
-Merged: **990** rows → **952** shows, duplicate rate **3.8 %**. Towns discovered: **4**.
-Index: **4** shard(s), 952 rows published, 0 outside the window, 0 refused, 51 723 bytes.
+Merged: **993** rows → **955** shows, duplicate rate **3.8 %**. Towns discovered: **4**.
+Index: **4** shard(s), 955 rows published, 0 outside the window, 0 refused, 52 067 bytes.
 <!-- mine:end -->
 
 ## The hit rate, measured after three towns
