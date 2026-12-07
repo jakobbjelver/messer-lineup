@@ -1,41 +1,25 @@
-name: messer-ui conformance
+name: conformance
 
-# The canon gate for this repo, the same three steps transcode and swipe run. It reads the public
-# messer-ui checkout, so a public repository can run it (the audit's old "needs the registry"
-# exemption was wrong: registry/ ships in that checkout).
-
+# Weekly, not per push. This answers "has an installed copy drifted from the canon",
+# which a commit does not change; the per-push half of the gate rides inside ci.yml.
+# The implementation is shared (jakobbjelver/ci) so sixteen repos cannot drift apart,
+# and the cron is staggered so they do not all start on the same minute.
 on:
-  # Weekly, not per push. This pass compares an installed block against registry/<item>; it
-  # answers "has a copy drifted", which a commit does not change, and it was costing a
-  # billed minute on every push. The per-push half of the gate (the static source pass) now
-  # rides in ci.yml, where it adds no job. Run by hand after a messer-ui canon bump.
   schedule:
-    - cron: "0 4 * * 1"
+    - cron: "20 4 * * 1"
   workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: conformance
+  cancel-in-progress: false
+
 jobs:
   conformance:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          repository: jakobbjelver/messer-ui
-          path: .messer-ui
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      # Source pass: colours, radii, icon set, type scale and fonts. No build, no browser.
-      # Fixtures and testdata are skipped by the walk: a scraped HTML page is input, not a surface.
-      - name: messer check (static)
-        run: node .messer-ui/scripts/check.mjs --app . --static
-      # `check` cannot see a stale block copy; this compares every installed block
-      # against registry/<item> (a deliberate divergence is declared in apps.json).
-      - name: installed blocks match the registry
-        run: node .messer-ui/scripts/blocks.mjs --app .
-      # The icons in this repo are a copy of the canon's mark; `npm run marks` regenerates them.
-      - name: installed icons match the canon marks
-        run: node .messer-ui/scripts/brand-check.mjs --app .
+    uses: jakobbjelver/ci/.github/workflows/conformance.yml@main
+    with:
+      node: "22"
+      web: web
+      static-pass: false
