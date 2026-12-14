@@ -106,24 +106,24 @@ itself ran for ~11 minutes and its table should not be a second measurement). Th
 hand-written on purpose; the numbers inside it are a command's output.
 
 <!-- mine:begin -->
-_nortic, tickster · measured · 2026-12-13T03:10:02Z_
+_nortic, tickster · measured · 2026-12-14T03:10:02Z_
 
 | Town | Source | Candidates | Rows | Not music | Filtered | Failures | Seconds |
 |---|---|---:|---:|---:|---:|---:|---:|
 | copenhagen | tickster | 32 | 20 | 4 | 0 | 0 | 17 |
-| gothenburg | nortic | 2164 | 12 | 5 | 0 | 0 | 0 |
-| gothenburg | tickster | 714 | 245 | 236 | 0 | 0 | 380 |
-| malmo | nortic | 2164 | 60 | 7 | 0 | 0 | 0 |
-| malmo | tickster | 220 | 131 | 23 | 0 | 0 | 117 |
-| stockholm | nortic | 2164 | 213 | 1081 | 0 | 0 | 1097 |
-| stockholm | tickster | 775 | 250 | 308 | 0 | 0 | 414 |
-| **total** | | **8233** | **931** | **1664** | **0** | **0** | |
+| gothenburg | nortic | 2114 | 13 | 5 | 0 | 0 | 0 |
+| gothenburg | tickster | 705 | 241 | 232 | 0 | 0 | 377 |
+| malmo | nortic | 2114 | 60 | 7 | 0 | 0 | 0 |
+| malmo | tickster | 217 | 129 | 22 | 0 | 0 | 116 |
+| stockholm | nortic | 2114 | 207 | 1062 | 0 | 0 | 1066 |
+| stockholm | tickster | 751 | 237 | 299 | 0 | 0 | 401 |
+| **total** | | **8047** | **907** | **1631** | **0** | **0** | |
 
-Music policy: **1664** rows dropped (category 1071, form:bingo 1, form:dating 1, form:dinner 2, form:forestallning 2, form:humor 2, form:julbord 1, form:kidz 1, form:middag 11, form:provning 42, form:stand-up 3, form:standup 3, form:tasting 6, form:wrestling 1, venue 517).
+Music policy: **1631** rows dropped (category 1052, form:bingo 1, form:dating 1, form:dinner 2, form:forestallning 2, form:humor 2, form:julbord 1, form:kidz 1, form:middag 11, form:provning 42, form:stand-up 3, form:standup 3, form:tasting 6, form:wrestling 1, venue 503).
 49 rows at 32 unclassified room(s): Brygghuset, Odenplan, Nia movement, Hängmattan (Musikens Hus), Filadelfia Convention Center, Glasklart, A house Ark, Calma Nightclub, Draken and 24 more. Published, and the next pass in `sources/venues` classifies them.
 
-Merged: **931** rows → **905** shows, duplicate rate **2.8 %**. Towns discovered: **4**.
-Index: **4** shard(s), 905 rows published, 0 outside the window, 0 refused, 50 315 bytes.
+Merged: **907** rows → **882** shows, duplicate rate **2.8 %**. Towns discovered: **4**.
+Index: **4** shard(s), 882 rows published, 0 outside the window, 0 refused, 49 010 bytes.
 <!-- mine:end -->
 
 ## The hit rate, measured after three towns
