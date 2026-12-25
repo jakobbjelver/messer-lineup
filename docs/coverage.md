@@ -106,24 +106,24 @@ itself ran for ~11 minutes and its table should not be a second measurement). Th
 hand-written on purpose; the numbers inside it are a command's output.
 
 <!-- mine:begin -->
-_nortic, tickster · measured · 2026-12-24T03:10:04Z_
+_nortic, tickster · measured · 2026-12-25T03:10:02Z_
 
 | Town | Source | Candidates | Rows | Not music | Filtered | Failures | Seconds |
 |---|---|---:|---:|---:|---:|---:|---:|
-| copenhagen | tickster | 31 | 19 | 4 | 0 | 0 | 16 |
-| gothenburg | nortic | 2331 | 12 | 2 | 0 | 0 | 0 |
-| gothenburg | tickster | 724 | 262 | 245 | 0 | 0 | 386 |
-| malmo | nortic | 2331 | 70 | 7 | 0 | 0 | 0 |
-| malmo | tickster | 229 | 145 | 19 | 0 | 0 | 123 |
-| stockholm | nortic | 2331 | 222 | 1174 | 0 | 0 | 1175 |
-| stockholm | tickster | 842 | 249 | 358 | 0 | 0 | 449 |
-| **total** | | **8819** | **979** | **1809** | **0** | **0** | |
+| copenhagen | tickster | 31 | 20 | 4 | 0 | 0 | 16 |
+| gothenburg | nortic | 2328 | 12 | 2 | 0 | 0 | 0 |
+| gothenburg | tickster | 724 | 265 | 250 | 0 | 0 | 386 |
+| malmo | nortic | 2328 | 70 | 7 | 0 | 0 | 0 |
+| malmo | tickster | 229 | 147 | 21 | 0 | 0 | 122 |
+| stockholm | nortic | 2328 | 226 | 1171 | 0 | 0 | 1178 |
+| stockholm | tickster | 862 | 251 | 374 | 0 | 0 | 461 |
+| **total** | | **8830** | **991** | **1829** | **0** | **0** | |
 
-Music policy: **1809** rows dropped (category 1164, form:allsang 5, form:dating 1, form:dinner 2, form:forestallning 2, form:humor 1, form:kollo 1, form:middag 9, form:provning 43, form:stand-up 2, form:standup 1, form:tasting 6, form:traning 1, form:wrestling 2, venue 569).
-76 rows at 52 unclassified room(s): Brygghuset, Odenplan, Nia movement, Ö2scenkonst Södermalm, Glasklart, Hängmattan (Musikens Hus), Digital storseans med Leo Eid, Gästabudet, Kulturhuset Hartwig, Svenska Mässan and 44 more. Published, and the next pass in `sources/venues` classifies them.
+Music policy: **1829** rows dropped (category 1161, form:allsang 5, form:dating 1, form:dinner 2, form:forestallning 2, form:humor 1, form:kollo 1, form:middag 10, form:provning 44, form:stand-up 2, form:standup 1, form:tasting 6, form:traning 1, form:wrestling 2, venue 590).
+78 rows at 53 unclassified room(s): Brygghuset, Odenplan, Nia movement, Ö2scenkonst Södermalm, Glasklart, Hängmattan (Musikens Hus), Digital storseans med Leo Eid, Gästabudet, Kulturhuset Hartwig, Svenska Mässan and 45 more. Published, and the next pass in `sources/venues` classifies them.
 
-Merged: **979** rows → **957** shows, duplicate rate **2.2 %**. Towns discovered: **4**.
-Index: **4** shard(s), 957 rows published, 0 outside the window, 0 refused, 52 829 bytes.
+Merged: **991** rows → **969** shows, duplicate rate **2.2 %**. Towns discovered: **4**.
+Index: **4** shard(s), 969 rows published, 0 outside the window, 0 refused, 53 401 bytes.
 <!-- mine:end -->
 
 ## The hit rate, measured after three towns
