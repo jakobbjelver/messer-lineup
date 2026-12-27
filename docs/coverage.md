@@ -106,24 +106,24 @@ itself ran for ~11 minutes and its table should not be a second measurement). Th
 hand-written on purpose; the numbers inside it are a command's output.
 
 <!-- mine:begin -->
-_nortic, tickster · measured · 2026-12-26T03:10:03Z_
+_nortic, tickster · measured · 2026-12-27T03:10:04Z_
 
 | Town | Source | Candidates | Rows | Not music | Filtered | Failures | Seconds |
 |---|---|---:|---:|---:|---:|---:|---:|
-| copenhagen | tickster | 31 | 19 | 4 | 0 | 0 | 16 |
-| gothenburg | nortic | 2281 | 12 | 2 | 0 | 0 | 0 |
-| gothenburg | tickster | 715 | 258 | 249 | 0 | 0 | 381 |
-| malmo | nortic | 2281 | 71 | 7 | 0 | 0 | 0 |
-| malmo | tickster | 227 | 146 | 21 | 0 | 0 | 121 |
-| stockholm | nortic | 2281 | 226 | 1130 | 0 | 0 | 1154 |
-| stockholm | tickster | 855 | 249 | 377 | 0 | 0 | 458 |
-| **total** | | **8671** | **981** | **1790** | **0** | **0** | |
+| copenhagen | tickster | 30 | 19 | 4 | 0 | 0 | 16 |
+| gothenburg | nortic | 2259 | 12 | 2 | 0 | 0 | 0 |
+| gothenburg | tickster | 709 | 251 | 249 | 0 | 0 | 378 |
+| malmo | nortic | 2259 | 71 | 6 | 0 | 0 | 0 |
+| malmo | tickster | 226 | 145 | 21 | 0 | 0 | 121 |
+| stockholm | nortic | 2259 | 225 | 1117 | 0 | 0 | 1144 |
+| stockholm | tickster | 847 | 248 | 373 | 0 | 0 | 460 |
+| **total** | | **8589** | **971** | **1772** | **0** | **0** | |
 
-Music policy: **1790** rows dropped (category 1120, form:allsang 5, form:dating 1, form:dinner 2, form:forestallning 2, form:humor 1, form:kollo 1, form:middag 10, form:provning 44, form:stand-up 2, form:standup 1, form:tasting 6, form:traning 1, form:wrestling 2, venue 592).
+Music policy: **1772** rows dropped (category 1107, form:allsang 5, form:dating 1, form:dinner 2, form:forestallning 2, form:humor 1, form:kollo 1, form:middag 10, form:provning 44, form:stand-up 2, form:standup 1, form:tasting 6, form:traning 1, form:wrestling 2, venue 587).
 76 rows at 51 unclassified room(s): Brygghuset, Odenplan, Nia movement, Ö2scenkonst Södermalm, Glasklart, Hängmattan (Musikens Hus), Digital storseans med Leo Eid, Gästabudet, Kulturhuset Hartwig, Svenska Mässan and 43 more. Published, and the next pass in `sources/venues` classifies them.
 
-Merged: **981** rows → **959** shows, duplicate rate **2.2 %**. Towns discovered: **4**.
-Index: **4** shard(s), 959 rows published, 0 outside the window, 0 refused, 52 520 bytes.
+Merged: **971** rows → **948** shows, duplicate rate **2.4 %**. Towns discovered: **4**.
+Index: **4** shard(s), 948 rows published, 0 outside the window, 0 refused, 51 925 bytes.
 <!-- mine:end -->
 
 ## The hit rate, measured after three towns
